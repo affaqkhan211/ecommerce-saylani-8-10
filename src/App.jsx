@@ -41,7 +41,7 @@ const App = () => {
           <div className="row">
             {
               tasks.map((task) => (
-                <div className='list-items'>
+                <div className='list-items' key={task}>
                 <h1>{task}</h1>
                 <button className='btn btn-danger' onClick={() => del(task)}>Delete</button>
                 </div>
